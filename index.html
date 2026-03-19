@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LNGSHOT - Шоу, Үзүүлбэр болон Гишүүдийн Танилцуулга</title>
+
+<meta name="description" content="LNGSHOT хамтлагийн албан ёсны вэбсайт. Шоу, үзүүлбэр, гишүүдийн танилцуулга болон сонирхолтой контентыг эндээс үзээрэй.">
+
+<!-- CANONICAL LINK (CHANGE DOMAIN LATER) -->
+<link rel="canonical" href="https://lngshot.com/">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+overflow:hidden;
+}
+
+/* PAGE */
+
+.page{
+position:absolute;
+width:100%;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+transition:opacity 1.5s;
+}
+
+/* HOME */
+
+#home{
+background:black;
+}
+
+/* MENU */
+
+#menu{
+opacity:0;
+pointer-events:none;
+background:url("group.png") center/cover no-repeat;
+position:absolute;
+overflow:auto;
+}
+
+/* DARK OVERLAY */
+
+#menu::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.75);
+top:0;
+left:0;
+}
+
+/* CONTENT */
+
+.menu-content{
+position:relative;
+z-index:2;
+text-align:center;
+padding:40px;
+max-width:900px;
+}
+
+/* LOGO */
+
+.logo{
+font-size:80px;
+letter-spacing:5px;
+color:#ff0000;
+cursor:pointer;
+
+text-shadow:
+0 0 10px #ff0000,
+0 0 20px #ff0000,
+0 0 40px #ff0000;
+
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px red;}
+to{ text-shadow:0 0 40px red;}
+}
+
+/* MENU CARDS */
+
+.menu-container{
+display:flex;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:rgba(0,0,0,0.6);
+padding:40px 60px;
+border-radius:10px;
+font-size:20px;
+cursor:pointer;
+transition:0.4s;
+border:1px solid #333;
+}
+
+.card:hover{
+transform:scale(1.1);
+background:#1a1a1a;
+}
+
+/* TEXT SECTION */
+
+.text-section{
+margin-top:50px;
+text-align:left;
+line-height:1.7;
+color:#ddd;
+}
+
+.text-section h2{
+color:#fff;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+
+<div id="home" class="page">
+
+<h1 style="position:absolute; top:-1000px;">
+LNGSHOT - Шоу болон Үзүүлбэрийн Албан Ёсны Вэбсайт
+</h1>
+
+<div class="logo" onclick="goMenu()">
+LNGSHOT
+</div>
+
+<p style="color:#aaa;">Tap the logo</p>
+
+</div>
+
+
+<!-- MENU PAGE -->
+
+<div id="menu" class="page">
+
+<div class="menu-content">
+
+<h2>Menu</h2>
+
+<div class="menu-container">
+
+<div class="card">Гишүүдийн танилцуулга</div>
+<div class="card">Шоу</div>
+<div class="card">Үзүүлбэр</div>
+
+</div>
+
+<!-- ✅ ADDED LONG SEO CONTENT -->
+
+<div class="text-section">
+
+<h2>LNGSHOT гэж юу вэ?</h2>
+<p>
+LNGSHOT бол орчин үеийн шоу, үзүүлбэр, энтертайнмент чиглэлээр үйл ажиллагаа явуулдаг уран бүтээлчдийн нэгдэл юм. 
+Манай хамтлаг нь тайзны өвөрмөц шийдэл, өндөр энерги, орчин үеийн хөгжим болон визуал эффектүүдийг хослуулсан 
+үзүүлбэрүүдээрээ үзэгчдэд шинэ мэдрэмжийг хүргэдэг.
+</p>
+
+<h2>Манай шоу болон үзүүлбэр</h2>
+<p>
+Бид төрөл бүрийн арга хэмжээ, фестиваль, тайзны тоглолтуудад оролцож, үзэгчдэд мартагдашгүй мөчүүдийг бэлэглэдэг. 
+Манай шоу нь гэрэл, дуу, хөдөлгөөн, уран бүтээлийн төгс хослол бөгөөд Монголын энтертайнмент салбарт шинэ өнгө төрхийг бий болгож байна.
+</p>
+
+<h2>Яагаад LNGSHOT-г сонгох вэ?</h2>
+<p>
+LNGSHOT нь бүтээлч байдал, мэргэжлийн түвшин, үзэгчдэд хүргэх сэтгэл хөдлөлөөрөө ялгардаг. 
+Бид үйлчлүүлэгч бүрт тохирсон шоу, тусгай үзүүлбэрийг санал болгож, арга хэмжээг илүү онцгой болгодог. 
+Манай баг үргэлж шинэ санаа, шинэлэг шийдлийг эрэлхийлж, илүү өндөр түвшний уран бүтээл хийхийг зорьдог.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function goMenu(){
+
+document.getElementById("home").style.opacity="0"
+
+setTimeout(()=>{
+document.getElementById("home").style.pointerEvents="none"
+document.getElementById("menu").style.opacity="1"
+document.getElementById("menu").style.pointerEvents="auto"
+},1200)
+
+}
+
+</script>
+
+</body>
+</html>
